@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Akansha! 👋
 
-<!--
-**akansha2006123/akansha2006123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Full-Stack Web Developer** focused on engineering efficient, modern, and scalable web applications. I love diving into complex backend logic just as much as crafting responsive, pixel-perfect frontends. 
 
-Here are some ideas to get you started:
+### 🛠️ What I work with:
+- **Frontend:** React, Next.js, Tailwind CSS, JavaScript (ES6+)
+- **Backend & Databases:** Node.js, Express.js, SQL, DBMS Architecture
+- **Workflow & Tools:** Git, GitHub, npm, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects & Focus:
+- 🌐 Developing robust, end-to-end full-stack applications.
+- ⚡ Optimizing application performance and database queries.
+- 🏆 Actively collaborating in tech hackathons and building rapid prototypes.
+
+### 📫 Connect with me:
+- **Email:** akanshanov.2006@gmail.com
+- **LinkedIn:** Akansha Bansal
+
+*"Turning coffee into clean, functional code."* ☕💻
+
